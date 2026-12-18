@@ -1,0 +1,7 @@
+raw_export/
+*.local.csv
+*.json
+*.txt
+*.cfg
+*oauth*
+*secret*
