@@ -1,0 +1,3 @@
+group,email,role
+sec-demo-audit@example.com,admin1@example.com,MEMBER
+sec-demo-audit@example.com,approved.analyst@example.com,MEMBER
